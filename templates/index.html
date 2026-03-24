@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h2>Student Contact Form</h2>
+
+<form action="/submit" method="post">
+  Name: <input type="text" name="name"><br><br>
+  Roll No: <input type="text" name="roll_no"><br><br>
+  Email: <input type="email" name="email"><br><br>
+  <button type="submit">Submit</button>
+  <br>
+<a href="/view">View All Students</a>
+</form>
+
+</body>
+</html>
